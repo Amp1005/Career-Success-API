@@ -1,0 +1,28 @@
+# Root repository ignores
+
+# Python virtual env
+.venv/
+
+# Node modules
+Dashboard/node_modules/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Ignore package lock at root if accidentally created
+package-lock.json
